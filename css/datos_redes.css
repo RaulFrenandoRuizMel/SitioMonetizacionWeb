@@ -1,0 +1,99 @@
+.ContenedorImagen {
+    height: 100%;
+    width: 100px;
+    float: left;
+}
+
+.contenedorRedesSociales {
+    width: 20%;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+    float: right;
+    margin: 1%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 15px;
+    border: solid rgb(204, 199, 199) 1px;
+    margin-top: 5%;
+    padding: 25px;
+}
+
+.imagenLogo {
+    width: 100px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #ff65bf;
+    float: left;
+}
+
+
+
+
+.contenedorRedSocial {
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contenedorRedSocial a {
+    text-decoration: none;
+    color: black;
+    font-family: funeteEnlaces;
+    font-size: .7em;
+    align-items: center;
+}
+
+.contenedorRedSocial a:hover {
+    text-decoration: none;
+    color: #ff65bf;
+    transition: .2s;
+}
+
+.contenedorRedSocial p {
+    margin: 0;
+    width: 70%;
+    font-size: 1.4em;
+    margin: 0%;
+    font-family: fuenteTextos;
+}
+
+.contenedorRedSocial img {
+    height: 25px;
+
+}
+
+.datos_redes {
+    width: 100%;
+    height: 310px;
+    margin-bottom: 30px;
+}
+
+.datosPerfil {
+    width: 70%;
+    height: 90%;
+    float: left;
+    margin: 5%;
+}
+
+.datosPerfil p {
+    font-size: 1.4em;
+    margin: 0%;
+    font-family: fuenteTextos;
+}
+
+.contenedorDatos {
+    width: 30%;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+    float: left;
+    margin: 1%;
+    border-radius: 15px;
+    border: solid rgb(204, 199, 199) 1px;
+    padding: 10px;
+
+
+}

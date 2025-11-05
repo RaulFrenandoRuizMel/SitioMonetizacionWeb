@@ -1,0 +1,327 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+p {
+    font-size: 1em;
+    margin: 0%;
+    font-family: fuenteTextos;
+}
+
+h1 {
+    font-size: 2em;
+    font-family: fuenteRaleway;
+
+}
+
+h3 {
+    font-size: 1.2em;
+}
+
+@font-face {
+    font-family: fuenteRaleway;
+    src: url(../Fuentes/raleway/Raleway-Medium.ttf);
+}
+
+@font-face {
+    font-family: funeteEnlaces;
+    src: url(../Fuentes/raleway/Raleway-Medium.ttf);
+}
+
+@font-face {
+    font-family: fuenteTextos;
+    src: url(../Fuentes/lato/Lato-Medium.ttf);
+}
+
+/*.contenedorRedSocial a
+{
+    font-size: 1em;
+}*/
+
+.datosPerfil p
+{
+    font-size: 1.4em;
+}
+
+.elementos_pagina_principal
+{
+    margin-left: 10%;
+    margin-bottom: 2%;
+    height: 1080px;
+    width: 80%;
+    padding: 15px;
+    background-color: #f89bd1;
+    border-radius: 15px;
+}
+
+.elementos_pagina_servicios
+{
+    margin-left: 10%;
+    margin-bottom: 2%;
+    margin-top: 2%;
+    height: 90vh;
+    width: 80%;
+    padding: 15px;
+    background-color: #f89bd1;
+    border-radius: 15px;
+}
+
+.elementos_pagina_forma_de_trabajo
+{
+    margin-left: 10%;
+    margin-bottom: 5%;
+    margin-top: 2%;
+
+    height: auto;
+    width: 80%;
+    padding: 15px;
+    background-color: #f89bd1;
+    border-radius: 15px;
+        padding-bottom: 45px;
+
+}
+
+.contenedorImagenes {
+    width: 100%;
+    height: 350px;
+    background-color: #f89bd1;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 15px;
+    padding: 2%;
+}
+
+.contenedorServicios {
+    width: 100%;
+    height: 100%;
+    background-color: #f89bd1;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 15px;
+    padding: 2%;
+}
+
+.titulo_servicio {
+    display: flex;
+    width: 40%;
+    height: 20%;
+
+    margin-left: 35%;
+    justify-content: center;
+    text-align: center;
+    border-bottom: solid black 2px;
+}
+
+.imagen_plantilla {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 23%;
+    height: 100%;
+    background-color: white;
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+}
+
+.imagen_plantilla img {
+    width: 95%;
+    height: 95%;
+}
+
+.banner_promocional {
+    width: 45%;
+    height: 100%;
+    background-color: white;
+    background-image: url(/img/imagenes/PUBLICACION_INSTA.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+}
+
+.contenedor_servicios {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.presentacion_modo_trabajo
+{
+    width: 96%;
+    height: 158px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 2%;
+    margin-left: 2%;
+    padding: 10px;
+    border-radius: 15px;
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+}
+
+.presentacion_modo_trabajo h1
+{
+    font-size: 1.5em;
+}
+
+.presentacion_servicio {
+    width: 100%;
+    height: 30%;
+    background-color: white;
+    border-radius: 15px;
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+
+}
+
+.texto_descripcion_servicio {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 70%;
+    margin-top: 15px;
+    border-radius: 15px;
+}
+
+.texto {
+    width: 60%;
+    height: 100%;
+    margin-left: 2%;
+    background-color: rgb(255, 255, 255);
+    padding: 5px;
+    justify-content: center;
+    text-align: center;
+}
+
+.imagen_servicio {
+    width: 35%;
+    height: 100%;
+    margin-left: 1.5%;
+    background-color: rgb(255, 255, 255);
+    justify-content: center;
+    text-align: center;
+}
+
+.imagen_servicio img {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+    justify-content: center;
+    text-align: center;
+}
+
+.texto_modo_trabajo
+{
+    font-size: 1.3em;
+}
+
+.imagen_derecha
+{
+    width: 20%;
+    height: 150%;
+    margin-left: auto;
+    border-radius: 15px;
+    background-image: url("/img/iconos/SVG/numeros1.svg");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: contain;
+
+    background-color: rgb(255, 255, 255);
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+}
+
+.imagen_derecha2
+{
+    width: 20%;
+    height: 150%;
+    margin-left: auto;
+    border-radius: 15px;
+    background-image: url("/img/iconos/SVG/numeros3.svg");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: contain;
+
+    background-color: rgb(255, 255, 255);
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+}
+
+.imagen_derecha3
+{
+    width: 20%;
+    height: 150%;
+    margin-left: auto;
+    border-radius: 15px;
+    background-image: url("/img/iconos/SVG/numeros5.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    background-color: rgb(255, 255, 255);
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+}
+
+.imagen_izquierda1
+{
+    width: 20%;
+    height: 150%;
+    margin-right: auto;
+    border-radius: 15px;
+    background-image: url("/img/iconos/SVG/numeros2.svg");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: contain;
+
+    background-color: rgb(255, 255, 255);
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+
+}
+
+.imagen_izquierda2
+{
+    width: 20%;
+    height: 150%;
+    margin-right: auto;
+    border-radius: 15px;
+    background-image: url("/img/iconos/SVG/numeros4.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    background-color: rgb(255, 255, 255);
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+
+}
+
+.imagen_izquierda3
+{
+    width: 20%;
+    height: 150%;
+    margin-right: auto;
+    border-radius: 15px;
+    background-image: url("/img/iconos/SVG/numeros6.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    background-color: rgb(255, 255, 255);
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+
+}
+
+.descripcion_animacion{
+ 
+    font-size: .99em;
+}

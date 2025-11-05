@@ -1,0 +1,226 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+p {
+    font-size: 1.4em;
+    margin: 0%;
+    font-family: fuenteTextos;   
+}
+
+h1 {
+    font-size: 2em;
+    font-family: fuenteRaleway;
+
+}
+
+
+h3 {
+    font-size: 1.2em;
+}
+
+@font-face {
+    font-family: fuenteRaleway;
+    src: url(../Fuentes/raleway/Raleway-Medium.ttf);
+}
+
+@font-face {
+    font-family: funeteEnlaces;
+    src: url(../Fuentes/raleway/Raleway-Medium.ttf);
+}
+
+@font-face {
+    font-family: fuenteTextos;
+    src: url(../Fuentes/lato/Lato-Medium.ttf);
+}
+
+main {
+  flex: 1;/*empuja el footer hacia abajo*/
+}
+
+.fondo
+{
+    width: 100%;
+    height: auto;
+    background-color: rgb(0, 0, 0);
+}
+
+.separador
+{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 150px;
+    background-color: #6e3288;
+}
+
+.separador h1   
+{
+    color: #ffffff;
+    margin-left: 25px;
+}
+
+
+.portada
+{
+    width: 100%;
+    height: 40vh;
+    background-image: url("../img/LogoLargoBlanco.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+    background-color: #ffffff;
+
+}
+
+
+
+
+
+.elementos_pagina_principal
+{
+    margin-left: 10%;
+    margin-bottom: 5%;
+    height: 90vh;
+    width: 80%;
+    padding: 15px;
+    background-color: #f89bd1;
+    border-radius: 15px;
+}
+
+.presentacion
+{
+    width: 96%;
+    height: 29%;
+    background-color: rgb(255, 255, 255);
+    margin-top: 2%;
+    margin-left: 2%;
+    padding: 10px;
+    border-radius: 15px;
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+}
+
+.titulo
+{
+    width: 40%;
+    height: 20%;
+    background-color: rgb(255, 255, 255);
+    margin-left: 35%;
+    justify-content: center;
+    text-align: center;
+    border-bottom: solid black 2px;
+}
+
+.texto
+{
+    width: 70%;
+    height: 100%;
+    margin-left: 5%;
+    background-color: rgb(255, 255, 255);
+    padding: 5px;
+    justify-content: center;
+    text-align: center;
+}
+
+.imagen_derecha_1
+{
+    width: 20%;
+    height: 150%;
+    margin-left: auto;
+    border-radius: 15px;
+    background-image: url("/img/imagenes/Fan_art_Ruby_Rose.png");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: contain;
+
+    background-color: rgb(255, 255, 255);
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+}
+
+.imagen_derecha_2
+{
+    width: 20%;
+    height: 150%;
+    margin-left: auto;
+    border-radius: 15px;
+    background-image: url("/img/imagenes/log_in_paint.png");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+
+    background-color: rgb(255, 255, 255);
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+}
+
+.imagen_izquierda
+{
+    width: 20%;
+    height: 150%;
+    margin-right: auto;
+    border-radius: 15px;
+    background-image: url("/img/imagenes/Foto_animacion.png");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+
+    background-color: rgb(255, 255, 255);
+    border: solid rgb(204, 199, 199) 1px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.2);
+
+}
+
+.texto_imagen
+{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 60%;
+    margin-top: 15px;
+}
+
+.barra_navegacion
+{
+    width:55%;
+    height: auto;
+    margin-left: auto;
+    background-color:rgb(255, 255, 255);
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+nav 
+{
+    border-bottom:1px solid black;
+}
+nav a
+{
+    width: 40px;
+    height: auto;
+    margin-left: auto;
+    margin-right: 5px;
+    text-decoration: none;
+    color: black;
+    font-size: 2em;
+    font-family: funeteEnlaces;
+
+}
+
+nav a:hover
+{
+    color: #ff65bf;
+    transition: .2s;
+}
+
+.activo
+{
+    color: #ff65bf;
+    text-decoration: underline;
+}
+

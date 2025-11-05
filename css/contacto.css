@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+p {
+    font-size: 1em;
+    margin: 0%;
+    font-family: fuenteTextos;
+}
+
+h1 {
+    font-size: 2em;
+    font-family: fuenteRaleway;
+
+}
+
+h3 {
+    font-size: 1.2em;
+}
+
+@font-face {
+    font-family: fuenteRaleway;
+    src: url(../Fuentes/raleway/Raleway-Medium.ttf);
+}
+
+@font-face {
+    font-family: funeteEnlaces;
+    src: url(../Fuentes/raleway/Raleway-Medium.ttf);
+}
+
+@font-face {
+    font-family: fuenteTextos;
+    src: url(../Fuentes/lato/Lato-Medium.ttf);
+}
+
+.elementos_pagina_contacto {
+    margin-left: 10%;
+    margin-bottom: 2%;
+    height: 1080px;
+    width: 80%;
+    padding: 15px;
+    background-color: #f89bd1;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.elementos_pagina_contacto h1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5%;
+    font-size: 3em;
+}
+
+.fondo_del_formulario {
+    width: 95%;
+    height: 95%;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 5%;
+}
+
+.metodo_de_pago,
+.especificaciones_del_cliente,
+.otro_medio_de_contacto,
+.correo_del_cliente,
+.solicitud_del_cliente,
+.apellido_del_cliente,
+.apellido_del_cliente,
+.nombre_del_cliente {
+    display: flex;
+    height: 5%;
+    width: 100%;
+    margin-bottom: 5%;
+}
+
+.metodo_de_pago p,
+.especificaciones_del_cliente p,
+.otro_medio_de_contacto p,
+.correo_del_cliente p,
+.solicitud_del_cliente p,
+.apellido_del_cliente p,
+.apellido_del_cliente p,
+.nombre_del_cliente p{
+
+    font-family: fuenteRaleway;
+    font-size: 2em;
+    width: 35%;
+}
+
+.metodo_de_pago input,
+.especificaciones_del_cliente input,
+.otro_medio_de_contacto input,
+.correo_del_cliente input,
+.solicitud_del_cliente input,
+.apellido_del_cliente input,
+.apellido_del_cliente input,
+.nombre_del_cliente input {
+
+    border: none;
+    border-bottom: solid 3px #000000;
+    width: 90%;
+}
+
+.elementos_pagina_contacto_requisitos {
+    margin-left: 5%;
+    margin-bottom: 2%;
+    margin-top: 2%;
+    height: 540px;
+    width: 90%;
+    padding:0%;
+    background-color: #f89bd1;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.elementos_pagina_contacto_requisitos h1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2%;
+    font-size: 3em;
+}
+
+.fondo_del_formulario_requisitos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 95%;
+    height: 95%;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 2%;
+}
+
+.contenedor_botones
+{
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    height: 15%;
+    border-radius: 15px;
+    justify-content: space-between;
+    margin-top: 50px;
+
+}
+
+.boton_porcentaje
+{
+    height: 100%;
+    width: 10%;
+    border-radius: 5px;
+    font-size: 2em;
+    font-family: fuenteRaleway;
+    cursor: pointer;
+}
+
+.boton_porcentaje:hover
+{
+    background-color: #999999;
+}
+
+.contenedor_tipo_de_empresa
+{
+    display: flex;
+    flex-direction: row;
+    width: 95%;
+    height: 15%;
+    border-radius: 15px;
+    justify-content: space-between;
+    margin-top: 50px;
+    margin-bottom: 50px
+}
+
+.boton_comision
+{
+    height: 100%;
+    width: 30%;
+    border-radius: 5px;
+    font-size: 2em;
+    font-family: fuenteRaleway;
+        cursor: pointer;
+}
+
+.boton_comision:hover
+{
+    background-color: #999999;
+}
+
+.nombre_de_empresa
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 15%;
+    width: 100%;
+    margin-bottom: 5%;
+}
+
+.nombre_de_empresa p{
+
+    font-family: fuenteRaleway;
+    font-size: 2em;
+    width: 35%;
+}
+
+.nombre_de_empresa input {
+
+    border: none;
+    border-bottom: solid 3px #000000;
+    width: 90%;
+    height: 100%;
+}
+
+.nombre_de_testimonio
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 15%;
+    width: 100%;
+    margin-bottom: 2%;
+}
+
+.nombre_de_testimonio p{
+
+    font-family: fuenteRaleway;
+    font-size: 2em;
+    width: 35%;
+}
+
+.nombre_de_testimonio input {
+
+    border: none;
+    border-bottom: solid 3px #000000;
+    width: 90%;
+    height: 100%;
+}
+
+.calificacion_y_opinion
+{
+    width: 100%;
+    height: 25%;
+    display: flex;
+    flex-direction: row;
+}
+
+.contenedor_estrellas
+{
+    display: flex;
+    width: 40%;
+    justify-content: space-between;
+}
+
+.contenedor_estrellas svg
+{
+    fill: #c2a83e;
+}
+
+.opinion_de_testimonio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 60%;
+    margin-bottom: 2%;
+}
+
+.opinion_de_testimonio p{
+
+    font-family: fuenteRaleway;
+    font-size: 2em;
+    width: 45%;
+}
+
+.opinion_de_testimonio input {
+
+    border: none;
+    border-bottom: solid 3px #000000;
+    width: 85%;
+    height: 100%;
+}
+
+.mensaje_del_testimonio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    margin-top: 2%;
+}
+
+.mensaje_del_testimonio p{
+
+    font-family: fuenteRaleway;
+    font-size: 2em;
+    width: 100%;
+}
+
+.mensaje_del_testimonio input {
+    border: none;
+    line-height: normal;
+    border-bottom: solid 3px #000000;
+    width: 100%;
+    height: 100%;
+}
+
+.boton_nuevo_comentario
+{
+    display: flex;
+    width: 100%;
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2%;
+}
+
+.dejar_nuevo_comentario
+{
+    height: 100%;
+    width: 30%;
+    border-radius: 5px;
+    font-size: 2em;
+    font-family: fuenteRaleway;
+    cursor: pointer;
+}
+
+.dejar_nuevo_comentario:hover
+{
+    background-color: #999999;
+}
